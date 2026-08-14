@@ -1,0 +1,2773 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<meta name="theme-color"
+content="#080808">
+
+<meta name="description"
+content="IPM – Igreja Profética do Ministério Jesus é Amor. Uma Igreja Cristã, Profética e Pentecostal.">
+
+<title>
+IPM – Igreja Profética do Ministério Jesus é Amor
+</title>
+
+
+<style>
+
+/* ==================================================
+   CONFIGURAÇÕES GERAIS
+================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+    background:#080808;
+
+    color:#f5f5f5;
+
+    line-height:1.7;
+
+    padding-bottom:90px;
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+.container{
+
+    width:92%;
+
+    max-width:1100px;
+
+    margin:auto;
+}
+
+section{
+    padding:80px 0;
+}
+
+.dark{
+    background:#090909;
+}
+
+.light{
+    background:#121212;
+}
+
+
+/* ==================================================
+   CABEÇALHO
+================================================== */
+
+header{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    z-index:1000;
+
+    background:
+    rgba(8,8,8,.97);
+
+    border-bottom:
+    1px solid
+    rgba(216,183,108,.35);
+
+    backdrop-filter:blur(12px);
+}
+
+.header-inner{
+
+    height:70px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+}
+
+.brand{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+}
+
+.logo-placeholder{
+
+    width:45px;
+    height:45px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:
+    linear-gradient(
+        135deg,
+        #f0d58c,
+        #8a6425
+    );
+
+    color:#111;
+
+    font-family:Arial,sans-serif;
+
+    font-size:13px;
+
+    font-weight:bold;
+}
+
+/*
+==================================================
+ LOGOTIPO FUTURO
+==================================================
+
+AMANHÃ, QUANDO ENVIARES O LOGOTIPO,
+SUBSTITUI O BLOCO .logo-placeholder
+POR:
+
+<img
+src="logo-ipm.png"
+class="logo-img"
+alt="Logo IPM">
+
+==================================================
+*/
+
+.logo-img{
+
+    width:55px;
+    height:55px;
+
+    object-fit:contain;
+}
+
+.brand-text strong{
+
+    display:block;
+
+    color:#d8b76c;
+
+    font-family:Arial,sans-serif;
+
+    font-size:14px;
+}
+
+.brand-text span{
+
+    display:block;
+
+    color:#999;
+
+    font-family:Arial,sans-serif;
+
+    font-size:9px;
+}
+
+
+/* ==================================================
+   PRINCIPAL
+================================================== */
+
+main{
+    padding-top:70px;
+}
+
+
+/* ==================================================
+   HERO
+================================================== */
+
+.hero{
+
+    min-height:
+    calc(100vh - 70px);
+
+    display:flex;
+
+    align-items:center;
+
+    text-align:center;
+
+    background:
+
+    radial-gradient(
+        circle at center,
+        rgba(216,183,108,.18),
+        transparent 50%
+    ),
+
+    #080808;
+}
+
+.hero-content{
+
+    max-width:900px;
+
+    margin:auto;
+}
+
+.eyebrow{
+
+    color:#d8b76c;
+
+    font-family:Arial,sans-serif;
+
+    font-size:11px;
+
+    font-weight:bold;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+}
+
+.hero h1{
+
+    font-size:
+    clamp(40px,8vw,76px);
+
+    line-height:1.05;
+
+    margin:20px 0;
+}
+
+.hero h1 span{
+
+    color:#d8b76c;
+
+    display:block;
+}
+
+.hero p{
+
+    color:#ddd;
+
+    font-size:
+    clamp(17px,3vw,23px);
+}
+
+
+/* ==================================================
+   BOTÕES
+================================================== */
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:12px;
+
+    margin-top:30px;
+}
+
+.btn{
+
+    display:inline-block;
+
+    border:
+    1px solid #d8b76c;
+
+    border-radius:30px;
+
+    padding:
+    12px 20px;
+
+    font-family:Arial,sans-serif;
+
+    font-size:11px;
+
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+.btn:hover{
+
+    transform:
+    translateY(-3px);
+}
+
+.btn-primary{
+
+    background:#d8b76c;
+
+    color:#111;
+}
+
+
+/* ==================================================
+   TÍTULOS
+================================================== */
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:40px;
+}
+
+.section-title small{
+
+    color:#d8b76c;
+
+    font-family:Arial,sans-serif;
+
+    font-size:11px;
+
+    font-weight:bold;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+}
+
+.section-title h2{
+
+    font-size:
+    clamp(30px,5vw,50px);
+
+    line-height:1.15;
+
+    margin-top:8px;
+}
+
+.section-title p{
+
+    max-width:750px;
+
+    margin:
+    15px auto 0;
+
+    color:#aaa;
+}
+
+
+/* ==================================================
+   TEXTO
+================================================== */
+
+.intro{
+
+    max-width:900px;
+
+    margin:auto;
+
+    text-align:center;
+}
+
+.intro p{
+
+    color:#ccc;
+
+    font-size:18px;
+
+    margin-bottom:18px;
+}
+
+
+/* ==================================================
+   VERSÍCULOS
+================================================== */
+
+.verse{
+
+    max-width:850px;
+
+    margin:30px auto;
+
+    padding:23px;
+
+    border-left:
+    4px solid #d8b76c;
+
+    background:
+    rgba(216,183,108,.07);
+}
+
+.verse p{
+
+    font-size:
+    clamp(18px,3vw,27px);
+
+    font-style:italic;
+}
+
+.verse cite{
+
+    display:block;
+
+    margin-top:10px;
+
+    color:#d8b76c;
+
+    font-family:Arial,sans-serif;
+
+    font-size:11px;
+
+    font-weight:bold;
+}
+
+
+/* ==================================================
+   CARTÕES
+================================================== */
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(2,1fr);
+
+    gap:20px;
+}
+
+.card{
+
+    background:#151515;
+
+    border:
+    1px solid
+    rgba(216,183,108,.15);
+
+    border-radius:18px;
+
+    padding:28px;
+}
+
+.card h3{
+
+    color:#d8b76c;
+
+    font-size:24px;
+
+    margin-bottom:12px;
+}
+
+.card p{
+
+    color:#bbb;
+}
+
+.card .verse{
+
+    margin-top:20px;
+
+    margin-bottom:0;
+
+    padding:15px;
+
+    border-left:
+    3px solid #d8b76c;
+}
+
+.card .verse p{
+
+    font-size:16px;
+
+    color:#ddd;
+}
+
+
+/* ==================================================
+   PROPÓSITO
+================================================== */
+
+.purpose{
+
+    max-width:900px;
+
+    margin:auto;
+
+    text-align:center;
+
+    padding:45px 25px;
+
+    border:
+    1px solid
+    rgba(216,183,108,.4);
+
+    border-radius:24px;
+
+    background:
+
+    radial-gradient(
+        circle,
+        rgba(216,183,108,.14),
+        transparent 65%
+    );
+}
+
+.purpose h3{
+
+    color:#d8b76c;
+
+    font-size:30px;
+
+    margin-bottom:15px;
+}
+
+
+/* ==================================================
+   LIVRO
+================================================== */
+
+.book{
+
+    max-width:900px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    230px 1fr;
+
+    gap:30px;
+
+    align-items:center;
+}
+
+.book-cover{
+
+    min-height:320px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    border:
+    2px solid #d8b76c;
+
+    border-radius:12px;
+
+    background:
+    linear-gradient(
+        145deg,
+        #171717,
+        #292929
+    );
+
+    color:#d8b76c;
+
+    font-size:23px;
+
+    font-weight:bold;
+}
+
+/*
+==================================================
+ CAPA DO LIVRO FUTURA
+==================================================
+
+SUBSTITUIR AMANHÃ POR:
+
+<img
+src="livro-oracoes-profeticas.jpg"
+class="book-cover-image"
+alt="Livro de Orações Proféticas">
+
+==================================================
+*/
+
+.book-cover-image{
+
+    width:230px;
+
+    border-radius:12px;
+}
+
+.book-text h3{
+
+    color:#d8b76c;
+
+    font-size:26px;
+
+    margin-bottom:15px;
+}
+
+.book-text p{
+
+    color:#ccc;
+
+    margin-bottom:12px;
+}
+
+
+/* ==================================================
+   FOTOGRAFIA MANUEL + GILMARA
+================================================== */
+
+.ministry-photo{
+
+    max-width:850px;
+
+    margin:40px auto;
+
+    text-align:center;
+}
+
+.ministry-photo-placeholder{
+
+    min-height:280px;
+
+    border:
+    1px dashed
+    rgba(216,183,108,.5);
+
+    border-radius:20px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    color:#8d8d8d;
+
+    background:
+    rgba(216,183,108,.03);
+
+    font-family:Arial,sans-serif;
+
+    font-size:12px;
+}
+
+/*
+==================================================
+ FOTO FUTURA
+==================================================
+
+AMANHÃ:
+
+<img
+src="manuel-gilmara.jpg"
+class="ministry-photo-image"
+alt="Profeta Manuel e Apóstola Gilmara">
+
+==================================================
+*/
+
+.ministry-photo-image{
+
+    width:100%;
+
+    max-width:850px;
+
+    border-radius:20px;
+
+    border:
+    1px solid
+    rgba(216,183,108,.4);
+}
+
+
+/* ==================================================
+   RÁDIO
+================================================== */
+
+.radio{
+
+    text-align:center;
+
+    padding:50px 25px;
+
+    border-radius:25px;
+
+    border:
+    1px solid
+    rgba(216,183,108,.4);
+
+    background:
+
+    radial-gradient(
+        circle,
+        rgba(216,183,108,.16),
+        transparent 65%
+    ),
+
+    #111;
+}
+
+.radio-title{
+
+    color:#d8b76c;
+
+    font-size:35px;
+}
+
+.live{
+
+    color:#ff7777;
+
+    font-family:Arial,sans-serif;
+
+    font-size:11px;
+
+    font-weight:bold;
+
+    margin-bottom:10px;
+}
+
+
+/* ==================================================
+   DECLARAÇÃO
+================================================== */
+
+.declaration{
+
+    text-align:center;
+
+    background:
+
+    radial-gradient(
+        circle,
+        rgba(216,183,108,.15),
+        transparent 60%
+    ),
+
+    #050505;
+}
+
+.declaration h2{
+
+    color:#d8b76c;
+
+    font-size:
+    clamp(40px,7vw,65px);
+
+    margin-bottom:25px;
+}
+
+.declaration p{
+
+    max-width:850px;
+
+    margin:
+    0 auto 12px;
+
+    color:#ddd;
+
+    font-size:18px;
+}
+
+
+/* ==================================================
+   RODAPÉ
+================================================== */
+
+footer{
+
+    text-align:center;
+
+    background:#050505;
+
+    border-top:
+    1px solid
+    rgba(255,255,255,.08);
+
+    padding:
+    45px 0 25px;
+}
+
+footer h3{
+
+    color:#d8b76c;
+}
+
+footer p{
+
+    color:#999;
+}
+
+.copyright{
+
+    margin-top:20px;
+
+    padding-top:18px;
+
+    border-top:
+    1px solid
+    rgba(255,255,255,.07);
+
+    color:#666;
+
+    font-family:Arial,sans-serif;
+
+    font-size:10px;
+}
+
+
+/* ==================================================
+   NAVEGAÇÃO INFERIOR
+================================================== */
+
+.bottom-nav{
+
+    position:fixed;
+
+    bottom:0;
+    left:0;
+
+    width:100%;
+
+    z-index:2000;
+
+    background:
+    rgba(8,8,8,.97);
+
+    border-top:
+    1px solid
+    rgba(216,183,108,.4);
+
+    box-shadow:
+    0 -8px 30px
+    rgba(0,0,0,.5);
+
+    backdrop-filter:blur(15px);
+
+    padding:
+    6px
+    4px
+    calc(
+        6px +
+        env(safe-area-inset-bottom)
+    );
+}
+
+.bottom-nav ul{
+
+    list-style:none;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(6,1fr);
+
+    max-width:700px;
+
+    margin:auto;
+}
+
+.bottom-nav a{
+
+    min-height:58px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:3px;
+
+    border-radius:10px;
+
+    color:#999;
+
+    font-family:Arial,sans-serif;
+
+    font-size:8px;
+
+    font-weight:bold;
+}
+
+.bottom-nav .icon{
+
+    font-size:19px;
+
+    line-height:1;
+}
+
+.bottom-nav a:hover,
+.bottom-nav a.active{
+
+    color:#d8b76c;
+
+    background:
+    rgba(216,183,108,.08);
+}
+
+
+/* ==================================================
+   RESPONSIVO
+================================================== */
+
+@media(max-width:800px){
+
+    .grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .book{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+    }
+
+    .book-cover{
+
+        width:235px;
+
+        margin:auto;
+    }
+
+}
+
+
+@media(min-width:801px){
+
+    body{
+
+        padding-bottom:0;
+    }
+
+    .bottom-nav{
+
+        width:min(680px,88%);
+
+        left:50%;
+
+        transform:
+        translateX(-50%);
+
+        bottom:18px;
+
+        border:
+        1px solid
+        rgba(216,183,108,.4);
+
+        border-radius:18px;
+
+        padding:5px;
+    }
+
+}
+
+
+@media(max-width:480px){
+
+    section{
+
+        padding:65px 0;
+    }
+
+    .hero{
+
+        padding:55px 0;
+    }
+
+    .buttons{
+
+        flex-direction:column;
+    }
+
+    .btn{
+
+        width:100%;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- ==================================================
+     CABEÇALHO
+================================================== -->
+
+<header>
+
+<div class="container header-inner">
+
+<a href="#inicio" class="brand">
+
+<div class="logo-placeholder">
+IPM
+</div>
+
+<div class="brand-text">
+
+<strong>
+IPM – JEA
+</strong>
+
+<span>
+Igreja Profética do Ministério Jesus é Amor
+</span>
+
+</div>
+
+</a>
+
+</div>
+
+</header>
+
+
+
+<main>
+
+
+<!-- ==================================================
+     INÍCIO
+================================================== -->
+
+<section id="inicio" class="hero">
+
+<div class="container hero-content">
+
+<div class="eyebrow">
+IPM – JEA
+</div>
+
+<h1>
+
+Igreja Profética do
+
+<span>
+Ministério Jesus é Amor
+</span>
+
+</h1>
+
+<p>
+
+Uma Igreja Cristã, Profética e Pentecostal.
+
+</p>
+
+<p>
+
+Onde o propósito é revelado,
+vidas são transformadas
+e o poder de Deus se manifesta.
+
+</p>
+
+
+<div class="buttons">
+
+<a
+class="btn btn-primary"
+href="https://nossa-radio.base44.app/radio/radio-ipm-jesus-e-amor-6un1ev9"
+target="_blank">
+
+📻 OUVIR A RÁDIO IPM
+
+</a>
+
+
+<a
+class="btn"
+href="https://wa.me/5591992787474"
+target="_blank">
+
+💬 WHATSAPP
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ==================================================
+     SALMO 23
+================================================== -->
+
+<section class="light">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>
+A nossa confiança
+</small>
+
+<h2>
+O Senhor é o nosso Pastor
+</h2>
+
+</div>
+
+
+<div class="verse">
+
+<p>
+
+“O SENHOR é o meu pastor;
+nada me falta.”
+
+</p>
+
+<cite>
+Salmo 23:1
+</cite>
+
+</div>
+
+
+<div class="intro">
+
+<p>
+
+A IPM declara esta verdade:
+Deus é o nosso Pastor.
+É Ele quem conduz,
+sustenta, protege,
+restaura e acompanha
+o Seu povo.
+
+</p>
+
+</div>
+
+
+<div class="verse">
+
+<p>
+
+“Certamente que a bondade e a misericórdia
+me seguirão todos os dias da minha vida;
+e habitarei na casa do SENHOR por longos dias.”
+
+</p>
+
+<cite>
+Salmo 23:6
+</cite>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ==================================================
+     SOBRE O MINISTÉRIO
+================================================== -->
+
+<section id="ministerio" class="dark">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>
+Quem somos
+</small>
+
+<h2>
+IPM – Jesus é Amor
+</h2>
+
+<p>
+
+Uma Igreja Cristã, Profética e Pentecostal,
+fundamentada na Palavra de Deus,
+na oração e na ação do Espírito Santo.
+
+</p>
+
+</div>
+
+
+<div class="intro">
+
+<p>
+
+A IPM – Igreja Profética do Ministério Jesus é Amor
+é um ministério cristão chamado para anunciar
+Jesus Cristo, proclamar a Palavra de Deus,
+despertar vidas para o seu propósito
+e conduzir pessoas a uma experiência
+profunda com a presença do Senhor.
+
+</p>
+
+
+<p>
+
+Somos uma igreja de identidade
+<strong>
+profética e pentecostal
+</strong>,
+que busca viver uma fé viva,
+fundamentada nas Escrituras
+e sensível à direção do Espírito Santo.
+
+</p>
+
+
+<p>
+
+A nossa missão é servir a Deus,
+edificar vidas, anunciar o Evangelho,
+orar, interceder, ministrar,
+restaurar e apontar sempre para Jesus Cristo.
+
+</p>
+
+</div>
+
+
+
+<!-- ESPAÇO PARA FOTO -->
+
+<div class="ministry-photo">
+
+<div class="ministry-photo-placeholder">
+
+📷 Espaço reservado para a fotografia
+do Profeta Manuel e da Apóstola Gilmara
+
+</div>
+
+</div>
+
+
+
+<div class="verse">
+
+<p>
+
+“Eu sou o caminho, e a verdade e a vida.
+Ninguém vem ao Pai, senão por mim.”
+
+</p>
+
+<cite>
+João 14:6
+</cite>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ==================================================
+     JESUS É O CENTRO
+================================================== -->
+
+<section class="light">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>
+O centro da nossa fé
+</small>
+
+<h2>
+Jesus Cristo é o Centro
+</h2>
+
+</div>
+
+
+<div class="purpose">
+
+<h3>
+JESUS É AMOR
+</h3>
+
+<p>
+
+Jesus Cristo não é apenas parte da nossa mensagem.
+Ele é o centro dela.
+
+</p>
+
+<p>
+
+É para Ele que apontamos.
+N'Ele colocamos a nossa esperança.
+Através d'Ele encontramos salvação,
+vida, transformação e propósito.
+
+</p>
+
+</div>
+
+
+<div class="verse">
+
+<p>
+
+“Porque Deus amou o mundo de tal maneira
+que deu o seu Filho unigénito,
+para que todo aquele que nele crê
+não pereça, mas tenha a vida eterna.”
+
+</p>
+
+<cite>
+João 3:16
+</cite>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ==================================================
+     PILARES DA IPM
+================================================== -->
+
+<section id="pilares" class="dark">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>
+A identidade espiritual da IPM
+</small>
+
+<h2>
+Os Pilares da IPM
+</h2>
+
+<p>
+
+A IPM é uma Igreja Cristã,
+Profética e Pentecostal,
+chamada para viver e anunciar
+a presença, o poder e a Palavra de Deus.
+
+</p>
+
+</div>
+
+
+<div class="intro">
+
+<p>
+
+Os pilares da IPM expressam aquilo
+que cremos, vivemos e ministramos
+diante de Deus e do Seu povo.
+
+</p>
+
+<p>
+
+<strong>
+ORAÇÃO • INTERCESSÃO • REVELAÇÃO • LIBERTAÇÃO
+</strong>
+
+</p>
+
+<p>
+
+Tudo fundamentado nas Sagradas Escrituras,
+na direção do Espírito Santo
+e tendo Jesus Cristo como centro
+de todas as coisas.
+
+</p>
+
+</div>
+
+
+<div class="grid">
+
+
+<!-- ORAÇÃO -->
+
+<div class="card">
+
+<h3>
+🙏 Oração
+</h3>
+
+<p>
+
+A oração é um lugar de comunhão,
+entrega, intimidade e dependência de Deus.
+
+Buscamos a presença do Senhor
+e colocamos diante d'Ele
+todas as coisas.
+
+</p>
+
+
+<div class="verse">
+
+<p>
+“Orai sem cessar.”
+</p>
+
+<cite>
+1 Tessalonicenses 5:17
+</cite>
+
+</div>
+
+</div>
+
+
+<!-- INTERCESSÃO -->
+
+<div class="card">
+
+<h3>
+🔥 Intercessão
+</h3>
+
+<p>
+
+Intercedemos por vidas,
+famílias, igrejas, cidades
+e por aqueles que necessitam
+de uma intervenção de Deus.
+
+Cremos no poder da oração
+intercessória e no chamado
+de permanecer na brecha.
+
+</p>
+
+
+<div class="verse">
+
+<p>
+
+“E busquei dentre eles um homem
+que levantasse o muro e se pusesse
+na brecha perante mim por esta terra.”
+
+</p>
+
+<cite>
+Ezequiel 22:30
+</cite>
+
+</div>
+
+</div>
+
+
+<!-- REVELAÇÃO -->
+
+<div class="card">
+
+<h3>
+👁️ Revelação
+</h3>
+
+<p>
+
+Cremos que o Espírito Santo conduz
+a Igreja à verdade e revela aquilo
+que Deus deseja comunicar ao Seu povo,
+sempre em concordância com a Palavra.
+
+A revelação não substitui a Bíblia;
+ela conduz o povo a compreender,
+discernir e aplicar a Palavra de Deus.
+
+</p>
+
+
+<div class="verse">
+
+<p>
+
+“Quando vier aquele Espírito de verdade,
+ele vos guiará em toda a verdade.”
+
+</p>
+
+<cite>
+João 16:13
+</cite>
+
+</div>
+
+</div>
+
+
+<!-- LIBERTAÇÃO -->
+
+<div class="card">
+
+<h3>
+⛓️ Libertação
+</h3>
+
+<p>
+
+Cremos no poder de Jesus Cristo
+para libertar, restaurar e transformar vidas.
+
+A libertação aponta para Cristo,
+para a verdade da Palavra
+e para uma vida de liberdade diante de Deus.
+
+</p>
+
+
+<div class="verse">
+
+<p>
+
+“Se, pois, o Filho vos libertar,
+verdadeiramente sereis livres.”
+
+</p>
+
+<cite>
+João 8:36
+</cite>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+<div class="purpose">
+
+<h3>
+🔥 UMA IGREJA PROFÉTICA E PENTECOSTAL
+</h3>
+
+<p>
+
+A IPM busca viver uma fé viva,
+sensível à direção do Espírito Santo,
+fundamentada na Palavra de Deus
+e centrada em Jesus Cristo.
+
+</p>
+
+<br>
+
+<p>
+
+Cremos na ação do Espírito Santo,
+nos dons espirituais, na oração,
+na intercessão, na revelação,
+na libertação, na restauração
+e na transformação de vidas.
+
+</p>
+
+<br>
+
+<p>
+
+<strong>
+
+Tudo para a glória de Deus,
+para a edificação da Igreja
+e para que vidas encontrem
+Jesus Cristo.
+
+</strong>
+
+</p>
+
+</div>
+
+
+<div class="verse">
+
+<p>
+
+“Mas recebereis a virtude do Espírito Santo,
+que há de vir sobre vós;
+e ser-me-eis testemunhas.”
+
+</p>
+
+<cite>
+Atos 1:8
+</cite>
+
+</div>
+
+
+<div class="verse">
+
+<p>
+
+“E não vos embriagueis com vinho,
+em que há contenda, mas enchei-vos do Espírito.”
+
+</p>
+
+<cite>
+Efésios 5:18
+</cite>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ==================================================
+     MISSÃO E PROPÓSITO
+================================================== -->
+
+<section class="light">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>
+O nosso chamado
+</small>
+
+<h2>
+Missão e Propósito
+</h2>
+
+</div>
+
+
+<div class="grid">
+
+
+<div class="card">
+
+<h3>
+📖 Anunciar
+</h3>
+
+<p>
+
+Anunciar Jesus Cristo
+e levar o Evangelho
+a pessoas e famílias.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+🔥 Ensinar
+</h3>
+
+<p>
+
+Ensinar a Palavra de Deus
+e fortalecer a fé
+através das Escrituras.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+🙏 Orar
+</h3>
+
+<p>
+
+Buscar a presença de Deus
+e permanecer em comunhão
+através da oração.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+👁️ Despertar
+</h3>
+
+<p>
+
+Despertar pessoas para o propósito
+e chamado que Deus colocou
+nas suas vidas.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+⛓️ Restaurar
+</h3>
+
+<p>
+
+Apontar para o Deus que restaura
+histórias, famílias, sonhos,
+esperança e fé.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+❤️ Servir
+</h3>
+
+<p>
+
+Servir a Deus e às pessoas
+com amor, humildade
+e dedicação.
+
+</p>
+
+</div>
+
+
+</div>
+
+
+<div class="verse">
+
+<p>
+
+“Porque somos feitura sua,
+criados em Cristo Jesus
+para boas obras.”
+
+</p>
+
+<cite>
+Efésios 2:10
+</cite>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ==================================================
+     VIDA DE ORAÇÃO
+================================================== -->
+
+<section id="oracao" class="dark">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>
+Uma vida diante de Deus
+</small>
+
+<h2>
+Oração e Intercessão
+</h2>
+
+<p>
+
+A IPM acredita numa Igreja que ora,
+intercede e permanece na presença de Deus.
+
+</p>
+
+</div>
+
+
+<div class="intro">
+
+<p>
+
+Oramos por famílias,
+filhos, casamentos,
+enfermos, necessitados,
+líderes, cidades e nações.
+
+</p>
+
+<p>
+
+Levantamos a nossa voz
+em favor daqueles que precisam
+de uma intervenção do Senhor.
+
+</p>
+
+</div>
+
+
+<div class="verse">
+
+<p>
+
+“Clama a mim, e responder-te-ei,
+e anunciar-te-ei coisas grandes
+e firmes que não sabes.”
+
+</p>
+
+<cite>
+Jeremias 33:3
+</cite>
+
+</div>
+
+
+<div class="verse">
+
+<p>
+“Orai sem cessar.”
+</p>
+
+<cite>
+1 Tessalonicenses 5:17
+</cite>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ==================================================
+     RESTAURAÇÃO
+================================================== -->
+
+<section class="light">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>
+Uma mensagem de esperança
+</small>
+
+<h2>
+Deus Ainda Restaura
+</h2>
+
+</div>
+
+
+<div class="intro">
+
+<p>
+
+A IPM carrega uma mensagem
+de restauração.
+
+</p>
+
+<p>
+
+Cremos que Deus ainda restaura
+histórias, famílias, sonhos,
+esperança, fé e propósito.
+
+</p>
+
+</div>
+
+
+<div class="verse">
+
+<p>
+
+“Perto está o SENHOR dos que têm
+o coração quebrantado.”
+
+</p>
+
+<cite>
+Salmo 34:18
+</cite>
+
+</div>
+
+
+<div class="verse">
+
+<p>
+
+“E eu vos restituirei os anos
+que comeu o gafanhoto.”
+
+</p>
+
+<cite>
+Joel 2:25
+</cite>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ==================================================
+     REVELAÇÃO E DIREÇÃO
+================================================== -->
+
+<section class="dark">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>
+Direção do Espírito Santo
+</small>
+
+<h2>
+Revelação e Propósito
+</h2>
+
+</div>
+
+
+<div class="intro">
+
+<p>
+
+Cremos que Deus continua falando
+com o Seu povo através da Sua Palavra
+e conduzindo a Igreja pelo Espírito Santo.
+
+</p>
+
+<p>
+
+A revelação deve sempre ser examinada
+à luz das Sagradas Escrituras,
+porque a Palavra de Deus é o fundamento
+da nossa fé.
+
+</p>
+
+</div>
+
+
+<div class="verse">
+
+<p>
+
+“Lâmpada para os meus pés é tua palavra,
+e luz para o meu caminho.”
+
+</p>
+
+<cite>
+Salmo 119:105
+</cite>
+
+</div>
+
+
+<div class="verse">
+
+<p>
+
+“Quando vier aquele Espírito de verdade,
+ele vos guiará em toda a verdade.”
+
+</p>
+
+<cite>
+João 16:13
+</cite>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ==================================================
+     LIVROS DE ORAÇÕES PROFÉTICAS
+================================================== -->
+
+<section id="livros" class="light">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>
+Biblioteca IPM
+</small>
+
+<h2>
+Livros de Orações Proféticas
+</h2>
+
+<p>
+
+Recursos para oração, edificação,
+fortalecimento da fé e busca
+pela presença de Deus.
+
+</p>
+
+</div>
+
+
+<div class="book">
+
+
+<div class="book-cover">
+
+LIVRO DE<br>
+ORAÇÕES<br>
+PROFÉTICAS
+
+</div>
+
+
+<div class="book-text">
+
+<h3>
+
+Livro de Orações Proféticas
+
+</h3>
+
+
+<p>
+
+<strong>
+33 Orações para Buscar a Presença de Deus,
+Fortalecer a Fé e Viver o Propósito do Senhor
+</strong>
+
+</p>
+
+
+<p>
+
+Um projeto para conduzir o leitor
+a momentos de oração, entrega,
+intercessão, declaração de fé
+e busca pela presença de Deus.
+
+</p>
+
+
+<p>
+
+As orações são fundamentadas
+nas Escrituras e direcionadas
+para fortalecer a vida espiritual,
+a fé e a comunhão com Deus.
+
+</p>
+
+
+<div class="verse">
+
+<p>
+
+“Chegai-vos a Deus,
+e ele se chegará a vós.”
+
+</p>
+
+<cite>
+Tiago 4:8
+</cite>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ==================================================
+     DESPERTA GERAÇÃO
+================================================== -->
+
+<section class="dark">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>
+Uma palavra para esta geração
+</small>
+
+<h2>
+Desperta, Geração
+</h2>
+
+</div>
+
+
+<div class="intro">
+
+<p>
+
+Existe uma geração que precisa voltar
+à Palavra, à oração, à presença de Deus
+e ao primeiro amor.
+
+</p>
+
+
+<p>
+
+<strong>
+
+Acorda.<br>
+Volta para Deus.<br>
+Volta para a Palavra.<br>
+Volta para a oração.<br>
+Volta para o propósito.<br>
+Volta para Jesus.
+
+</strong>
+
+</p>
+
+</div>
+
+
+<div class="verse">
+
+<p>
+
+“Desperta, tu que dormes,
+e levanta-te dentre os mortos,
+e Cristo te esclarecerá.”
+
+</p>
+
+<cite>
+Efésios 5:14
+</cite>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ==================================================
+     RÁDIO IPM
+================================================== -->
+
+<section id="radio" class="light">
+
+<div class="container">
+
+
+<div class="radio">
+
+
+<div class="live">
+
+🔴 RÁDIO IPM – JESUS É AMOR
+
+</div>
+
+
+<h2 class="radio-title">
+
+Rádio IPM
+
+</h2>
+
+
+<p>
+
+Uma extensão da missão da IPM
+para levar louvor, Palavra,
+oração, fé e esperança.
+
+</p>
+
+
+<div class="buttons">
+
+
+<a
+class="btn btn-primary"
+href="https://nossa-radio.base44.app/radio/radio-ipm-jesus-e-amor-6un1ev9"
+target="_blank">
+
+📻 OUVIR A RÁDIO
+
+</a>
+
+
+<a
+class="btn"
+href="https://wa.me/5591992787474?text=Olá%20IPM.%20Gostaria%20de%20pedir%20oração."
+target="_blank">
+
+🙏 PEDIR ORAÇÃO
+
+</a>
+
+
+</div>
+
+</div>
+
+
+<div class="verse">
+
+<p>
+
+“Assim será a palavra que sair da minha boca:
+ela não voltará para mim vazia.”
+
+</p>
+
+<cite>
+Isaías 55:11
+</cite>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ==================================================
+     CONTACTO
+================================================== -->
+
+<section id="contacto" class="dark">
+
+<div class="container">
+
+
+<div class="section-title">
+
+<small>
+Fale connosco
+</small>
+
+<h2>
+Contacto IPM
+</h2>
+
+</div>
+
+
+<div class="purpose">
+
+<h3>
+IPM – JEA
+</h3>
+
+
+<p>
+
+<strong>
+IPM – Igreja Profética do Ministério Jesus é Amor
+</strong>
+
+</p>
+
+
+<p>
+
+Igreja Cristã, Profética e Pentecostal
+
+</p>
+
+
+<p>
+
+Profeta Manuel &amp; Apóstola Gilmara
+
+</p>
+
+
+<br>
+
+
+<p>
+
+📱 WhatsApp:
+
+<strong>
++55 91 99278-7474
+</strong>
+
+</p>
+
+
+<p>
+
+✉️ contato.ipmjea@gmail.com
+
+</p>
+
+
+<div class="buttons">
+
+
+<a
+class="btn btn-primary"
+href="https://wa.me/5591992787474"
+target="_blank">
+
+💬 FALAR PELO WHATSAPP
+
+</a>
+
+
+<a
+class="btn"
+href="https://nossa-radio.base44.app/radio/radio-ipm-jesus-e-amor-6un1ev9"
+target="_blank">
+
+📻 RÁDIO IPM
+
+</a>
+
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ==================================================
+     DECLARAÇÃO FINAL
+================================================== -->
+
+<section class="declaration">
+
+<div class="container">
+
+
+<h2>
+JESUS É AMOR
+</h2>
+
+
+<p>
+
+Onde houver alguém sem esperança,
+que a Palavra leve esperança.
+
+</p>
+
+
+<p>
+
+Onde houver alguém ferido,
+que a oração leve consolo.
+
+</p>
+
+
+<p>
+
+Onde houver alguém perdido,
+que Jesus seja apresentado
+como o caminho.
+
+</p>
+
+
+<p>
+
+Onde houver uma família em crise,
+que a presença de Deus
+traga restauração.
+
+</p>
+
+
+<p>
+
+Onde houver alguém sem propósito,
+que Deus desperte aquilo
+que colocou dentro dessa vida.
+
+</p>
+
+
+<div class="verse">
+
+<p>
+
+“Vós sois a luz do mundo.”
+
+</p>
+
+<cite>
+Mateus 5:14
+</cite>
+
+</div>
+
+
+<p style="color:#d8b76c">
+
+
+<strong>
+
+IPM – Igreja Profética do Ministério Jesus é Amor
+
+</strong>
+
+<br>
+
+Igreja Cristã, Profética e Pentecostal
+
+<br><br>
+
+Profeta Manuel &amp; Apóstola Gilmara
+
+<br><br>
+
+“ Onde o propósito é revelado,
+vidas são transformadas
+e o poder de Deus se manifesta. ”
+
+</p>
+
+</div>
+
+</section>
+
+
+</main>
+
+
+
+<!-- ==================================================
+     RODAPÉ
+================================================== -->
+
+<footer>
+
+<div class="container">
+
+<h3>
+
+IPM – Igreja Profética do Ministério Jesus é Amor
+
+</h3>
+
+<p>
+IPM – JEA
+</p>
+
+<p>
+Igreja Cristã, Profética e Pentecostal
+</p>
+
+<p>
+Profeta Manuel &amp; Apóstola Gilmara
+</p>
+
+<p>
+Jesus é Amor.
+</p>
+
+
+<div class="copyright">
+
+© 2026 IPM – JEA.
+Todos os direitos reservados.
+
+</div>
+
+</div>
+
+</footer>
+
+
+
+<!-- ==================================================
+     NAVEGAÇÃO INFERIOR
+================================================== -->
+
+<nav class="bottom-nav">
+
+<ul>
+
+
+<li>
+
+<a
+href="#inicio"
+class="active">
+
+<span class="icon">
+⌂
+</span>
+
+Início
+
+</a>
+
+</li>
+
+
+<li>
+
+<a href="#ministerio">
+
+<span class="icon">
+✝
+</span>
+
+Ministério
+
+</a>
+
+</li>
+
+
+<li>
+
+<a href="#pilares">
+
+<span class="icon">
+🔥
+</span>
+
+Pilares
+
+</a>
+
+</li>
+
+
+<li>
+
+<a href="#livros">
+
+<span class="icon">
+📖
+</span>
+
+Livros
+
+</a>
+
+</li>
+
+
+<li>
+
+<a href="#radio">
+
+<span class="icon">
+📻
+</span>
+
+Rádio
+
+</a>
+
+</li>
+
+
+<li>
+
+<a href="#contacto">
+
+<span class="icon">
+💬
+</span>
+
+Contacto
+
+</a>
+
+</li>
+
+
+</ul>
+
+</nav>
+
+
+
+<script>
+
+/* ==================================================
+   NAVEGAÇÃO AUTOMÁTICA
+================================================== */
+
+const links =
+document.querySelectorAll(
+    '.bottom-nav a'
+);
+
+const sections =
+document.querySelectorAll(
+    'main section[id]'
+);
+
+
+const observer =
+new IntersectionObserver(
+
+(entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+links.forEach(link=>{
+
+link.classList.remove(
+    'active'
+);
+
+if(
+link.getAttribute('href')
+===
+'#' + entry.target.id
+){
+
+link.classList.add(
+    'active'
+);
+
+}
+
+});
+
+}
+
+});
+
+},
+
+{
+rootMargin:
+'-40% 0px -50% 0px'
+}
+
+);
+
+
+sections.forEach(section=>{
+
+observer.observe(section);
+
+});
+
+</script>
+
+
+</body>
+
+</html>
